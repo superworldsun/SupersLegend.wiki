@@ -1,6 +1,6 @@
 # Welcome to the SupersLegend wiki!
 ## Version 1.20.1
-### Items
+### [Items](https://github.com/superworldsun/SupersLegend/wiki/1.20.1-Items)
 ### Equipment
 ### Blocks
 ### Misc
